@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> WILDFLOWER Statistics</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <nav class="nav-box">
+        <ul>
+            <li><a href="../index.html">Back</a></li>
+        </ul>
+    </nav>
+    <h1>WILDFLOWER Statistics</h1>
+<h2>Streams Over Time</h2>
+<canvas id="graph"></canvas>
+<script>
+const graph = document.getElementById("graph");
+new Chart(graph, {
+   type: "line",
+   data: {
+       labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+       datasets: [{
+           label: "Streams (Millions)",
+           data: [1100, 1250, 1400, 1550, 1700, 1850, 2000, 2150, 2300, 2450, 2600, 2750],
+           borderColor: "green"
+           ,backgroundColor: "rgba(0,128,0,0.2)",
+           fill: true,
+       }]
+   },
+   options: {
+       scales: {
+           x: {
+               grid: {
+                   color: "rgba(140, 140, 140, 0.523)"
+               }
+           },
+           y: {
+               grid: {
+                   color: "rgba(140, 140, 140, 0.523)"
+               }
+           }
+       }
+   }
+});
+</script>
+</body>
+</html>

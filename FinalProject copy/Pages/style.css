@@ -1,0 +1,52 @@
+/*style.css */
+body {
+    background: rgb(0, 0, 0);
+    color: rgb(111, 109, 109);
+    font-family: Arial, sans-serif;
+    margin: 0 auto;
+    padding: 40px;
+}
+h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 30px;
+    font-family:Palatino, URW Palladio L, serif;
+}
+h1 {
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 50px;
+    font-family:Palatino, URW Palladio L, serif;
+}
+nav ul li a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 25px;
+    padding: 0;
+    text-align:left;
+    font-size: 30px;
+    font-weight:bold;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0px;
+    padding: 0px;
+}
+.nav-box{
+    background: #04c938;
+    border-radius: 20px;
+    padding: 20px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 70px;
+    height: 30px;
+    transition: transform 0.2s ease;
+}
+.nav-box:hover {
+    transform: scale(1.05);
+}

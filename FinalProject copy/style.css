@@ -1,0 +1,129 @@
+/* style.css */
+
+body {
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 50px;
+    font-family:Palatino, URW Palladio L, serif;
+}
+h2 {
+    font-family:Palatino, URW Palladio L, serif;
+}
+p{
+    font-family:Palatino, URW Palladio L, serif;
+}
+.songcontainer{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin-left: 50px;
+    margin-right: 10px;
+}
+
+.song-box{
+    background: #6b6b6b;
+    border-radius: 20px;
+    padding: 20px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    height: 180px;
+    transition: transform 0.2s ease;
+}
+.song-box:hover {
+    transform: scale(1.05);
+}
+.song-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    flex: 1;
+    min-width: 0;
+}
+.song-info h2 {
+    position: static;
+    color: white;
+    text-shadow: 2px 2px 8px black;
+
+    margin: 0 0 5px 0;
+    font-size: 25px;
+}
+.artist {
+    color: #ddd;
+    margin: 0;
+    font-size: 17px;
+}
+.length {
+    font-size: 16px;
+    color: #bbb;
+    margin: 0;
+}
+.album-cover {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+
+    margin-left: 20px;
+}
+.rank{
+    margin: 0 0 6px 0;
+    font-size: 16px;
+    color: #cfcfcf;
+    font-weight: bold;
+}
+.play-btn{
+    width: 90px;
+    padding: 8px;
+
+    background: #1DB954;
+    color: white;
+    border: none;
+    border-radius: 50px;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+.play-btn:hover{
+    background:#1ed760;
+    transform:scale(1.05);
+}
+.song-bottom {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 12px;
+}
+.song-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    margin: 0;
+    padding: 0;
+}
+canvas{
+    max-width:900px;
+    height:450px;
+    margin:40px auto;
+    display:block;
+
+    background:rgb(255, 248, 248);
+    border-radius:15px;
+    padding:20px;
+}
